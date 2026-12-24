@@ -1,7 +1,9 @@
 {
   "apps": {
-    "greenroom2": {
+    "greenroom2-web": {
       "resolveFrom": "greenroom2",
+      "hooksFile": "builderbee-setup/greenroom2/web.hooks.ts",
+      "hookReadyTimeoutMs": 180000,
       "devServer": "runOnDemand",
       "preview": "manual"
     }
