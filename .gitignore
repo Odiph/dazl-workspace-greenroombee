@@ -1,0 +1,9 @@
+# --- dazl session rules (managed by the engine; keep last) ---
+/.home/
+/.dazl/
+node_modules/
+/build/
+/.netlify/
+# repositories: each keeps its own history and remote
+/greenroom2/
+# --- end dazl session rules ---

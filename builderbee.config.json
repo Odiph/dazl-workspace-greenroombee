@@ -1,0 +1,9 @@
+{
+  "apps": {
+    "greenroom2": {
+      "resolveFrom": "greenroom2",
+      "devServer": "runOnDemand",
+      "preview": "manual"
+    }
+  }
+}
